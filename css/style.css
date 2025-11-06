@@ -1,0 +1,414 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+/* CONTENEDOR PRINCIPAL */
+.banner-pago-container {
+    max-width: 1200px;
+    margin: 0 300px 20px 300px;
+    padding: 0;
+    overflow: hidden;
+}
+/* BOTÓN */
+.boton-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.boton-comprar {
+    background: #EE327F;
+    color: #ffffff;
+    font-family: 'Staatliches', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    border: none;
+    border-radius: 10px;
+    padding: 2px 10px;
+    width: 100%;
+    max-width: 500px;
+    cursor: pointer;
+}
+
+.banner-pago {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    justify-content: center;
+}
+
+.banner-interno {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    background: #EE327F;
+    /* QUITADO: border-radius: 8px; */
+}
+
+.texto-banner-marquee {
+    width: 100%;
+    padding: 12px 0;
+    background: #EE327F;
+}
+
+.marquee-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 20s linear infinite;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.marquee-content span {
+    display: inline-block;
+    padding-right: 50px;
+}
+
+/* Animación del marquee - CORREGIDA: de izquierda a derecha */
+@keyframes marquee {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 300px;
+    padding: 20px 0;
+}
+
+.imagen-producto-container {
+   width: 100%;
+   margin: 0 0 25px 0px;
+   text-align: center;
+    box-sizing: border-box;
+}
+.imagen-producto{
+     width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    object-fit: cover;
+}
+.gif-container {
+    width: 100%;
+    margin: 0 0 25px 0;
+    text-align: center;
+}
+
+.gif-producto {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.seccion-contenedor {
+    background: #FFFFFF;
+    border: 1px solid #333B78;
+    border-radius: 10px;
+    box-shadow: 2.62px 3.02px 4px 4px rgba(18, 18, 18, 0.2);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* TÍTULO */
+.titulo-container {
+    margin-bottom: 0;
+    padding: 20px 20px 0;
+    text-align: center;
+
+}
+
+.titulo-principal {
+    font-family: 'Staatliches', sans-serif;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 100%;
+    text-align: center;
+    color: #EE327F;
+    margin: 0;
+}
+
+/* LISTA */
+.lista-container {
+    margin-bottom: 0;
+    padding: 0 20px 20px;
+    text-align: left;
+    
+}
+
+.lista-beneficios {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+    color: #030303;
+    text-align: left;
+    word-break: break-word;
+}
+
+/* PREGUNTA CON FLEX PARA ALINEAR FLECHA */
+.faq-pregunta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    color: #121212;
+    padding: 8px 24px;
+    cursor: pointer;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #121212;
+}
+
+/* FLECHAS FAQ */
+.faq-flecha {
+    width: 16px;
+    height: 16px;
+    color: #121212;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.faq-item.active .faq-flecha {
+    transform: rotate(180deg);
+}
+
+/* PREGUNTAS */
+.preguntas-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.preguntas-titulo h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+    color: #EE327F;
+    margin: 0;
+}
+
+.preguntas-subtitulo p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    color: #151515;
+    margin: 0;
+}
+
+.precios-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.precio-antiguo {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 35px;
+    color: #828282;
+    text-decoration: line-through;
+}
+
+.precio-actual {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 60px;
+    color: #EE327F;
+    line-height: 150%;
+}
+
+.descuento {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 40px;
+    color: #EE327F;
+    margin-bottom: 36px;
+}
+
+
+
+/* IMÁGENES */
+.imagenes-container img {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+/* FAQ */
+.faq-container {
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #121212;
+    margin-bottom: 16px;
+}
+
+.faq-respuesta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    color: #030303;
+    padding: 8px 24px;
+    line-height: 110%;
+    display: none;
+}
+
+.faq-item.active .faq-respuesta {
+    display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .contenedor-principal {
+        margin: 0 20px;
+    }
+
+    .banner-pago-container {
+        margin: 0 20px 20px 20px;
+    }
+
+    .titulo-principal {
+        font-size: 23px;
+        line-height: 150%;
+    }
+
+    .lista-beneficios {
+        font-size: 23px;
+        line-height: 150%;
+    }
+
+    .precio-antiguo {
+        font-size: 23px;
+    }
+
+    .precio-actual {
+        font-size: 23px;
+    }
+
+    .descuento {
+        font-size: 23px;
+    }
+
+    .preguntas-titulo h2 {
+        font-size: 23px;
+    }
+
+    .preguntas-subtitulo p {
+        font-size: 16px;
+    }
+
+    .faq-pregunta {
+        font-size: 14px;
+    }
+
+    .texto-contenido {
+        font-size: 16px;
+        line-height: 180%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor-principal {
+        padding: 15px 5px;
+        margin-bottom: 29px;
+        margin: 0 15px;
+    }
+
+    .banner-pago-container {
+        margin: 0 15px 15px 15px;
+        padding: 0 15px;
+    }
+
+    .titulo-principal {
+        font-size: 28px;
+        line-height: 100%;
+    }
+
+    .lista-container {
+        padding: 15px;
+        margin-bottom: 12px;
+    }
+
+    .lista-beneficios {
+        font-size: 15px;
+        line-height: 110%;
+    }
+
+    .precio-antiguo {
+        font-size: 25px;
+    }
+
+    .precio-actual {
+        font-size: 35px;
+    }
+
+    .descuento {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .boton-comprar {
+        font-size: 20px;
+    }
+
+    .preguntas-titulo h2 {
+        font-size: 35px;
+    }
+
+    .preguntas-subtitulo p {
+        font-size: 19px;
+    }
+
+    .faq-pregunta {
+        font-size: 18px;
+    }
+
+    .faq-respuesta {
+        font-size: 16px;
+    }
+
+    .texto-contenido {
+        font-size: 14px;
+        line-height: 180%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor-principal {
+        margin: 0 10px;
+    }
+
+    .banner-pago-container {
+        margin: 0 10px 10px 10px;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .imagen-producto {
+        width: calc(100% - 40px);
+        margin: 0 20px 20px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .imagen-producto {
+        width: calc(100% - 30px);
+        margin: 0 15px 15px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .imagen-producto {
+        width: calc(100% - 20px);
+        margin: 0 10px 10px 10px;
+    }
+}
